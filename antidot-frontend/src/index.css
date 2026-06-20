@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-antidot-border;
+  }
+  body {
+    @apply bg-antidot-bg text-slate-200 min-h-screen;
+  }
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-white/10 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-white/20;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-antidot-card/80 backdrop-blur-xl border border-white/[0.08] rounded-xl shadow-card;
+  }
+  .nav-item {
+    @apply flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium text-slate-400
+           transition-all duration-200 hover:bg-white/5 hover:text-white;
+  }
+  .nav-item-active {
+    @apply bg-blue-500/15 text-blue-400 border border-blue-500/20;
+  }
+}
